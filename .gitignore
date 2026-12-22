@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+.turbo/
+.next/
+dist/
+coverage/
+.omc/
+.claude/settings.local.json
