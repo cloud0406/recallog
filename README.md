@@ -11,6 +11,18 @@
 - 인프라: Docker, GitHub Actions, AWS (ECR, EC2, S3), Sentry, UptimeRobot
 - 테스트: Vitest, Playwright
 
+## 로컬 실행
+
+필요한 것: Node 24 이상, pnpm, Docker
+
+```bash
+pnpm install
+cp .env.example .env
+docker compose up -d
+```
+
+PostgreSQL은 `localhost:5433`에 뜬다. 5432는 다른 PostgreSQL과 겹치지 않게 비워 둔다.
+
 ## 진행 상황
 
 [notes/PROGRESS.md](notes/PROGRESS.md)
